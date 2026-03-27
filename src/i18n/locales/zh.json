@@ -1,0 +1,143 @@
+{
+  "app": {
+    "title": "Owl - Rclone UI",
+    "subtitle": "云存储管理工具"
+  },
+  "nav": {
+    "remotes": "远程服务",
+    "sync": "同步",
+    "mount": "挂载",
+    "history": "历史记录",
+    "settings": "设置"
+  },
+  "sidebar": {
+    "collapse": "收起侧边栏",
+    "expand": "展开侧边栏"
+  },
+  "common": {
+    "add": "添加",
+    "edit": "编辑",
+    "delete": "删除",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "close": "关闭",
+    "minimize": "最小化",
+    "maximize": "最大化",
+    "restore": "还原",
+    "name": "名称",
+    "type": "类型",
+    "status": "状态",
+    "action": "操作",
+    "error": "错误",
+    "success": "成功",
+    "loading": "加载中..."
+  },
+  "remotes": {
+    "title": "添加远程云服务",
+    "addNew": "添加新的远程服务",
+    "provider": "云服务提供商",
+    "config": "配置信息",
+    "empty": "还没有添加任何远程服务",
+    "selectProvider": "请选择云服务提供商",
+    "deleteConfirm": "确认删除此远程服务吗？"
+  },
+  "sync": {
+    "title": "同步服务",
+    "createTask": "创建同步任务",
+    "source": "源位置",
+    "destination": "目标位置",
+    "status.idle": "待机中",
+    "status.running": "同步中",
+    "status.paused": "已暂停",
+    "status.completed": "已完成",
+    "status.error": "出错",
+    "progress": "进度",
+    "files": "文件",
+    "startTime": "开始时间",
+    "endTime": "结束时间",
+    "speed": "速度",
+    "empty": "还没有创建任何同步任务"
+  },
+  "mount": {
+    "title": "云服务挂载本地",
+    "createMount": "创建新的挂载",
+    "mountPath": "本地挂载路径",
+    "readOnly": "只读",
+    "active": "激活状态",
+    "empty": "还没有创建任何挂载"
+  },
+  "history": {
+    "title": "同步历史记录和日志",
+    "duration": "耗时",
+    "size": "数据大小",
+    "empty": "还没有同步历史记录"
+  },
+  "settings": {
+    "title": "设置",
+    "general": "常规功能",
+    "transfer": "传输",
+    "syncSettings": "同步",
+    "notifications": "通知",
+    "advanced": "高级设置",
+    "language": "语言",
+    "theme": "主题",
+    "startOnBoot": "开机启动",
+    "minimizeToTray": "关闭时最小化到托盘",
+    "checkUpdates": "启动时检查更新",
+    "concurrency": "并发数量",
+    "bandwidthLimit": "带宽限制 (KB/s)",
+    "compression": "启用压缩",
+    "autoSync": "自动同步",
+    "autoSyncInterval": "自动同步间隔 (分钟)",
+    "enableNotifications": "启用通知",
+    "notificationSound": "通知声音",
+    "rclonePath": "rclone 安装目录",
+    "rcloneConfigPath": "rclone 配置文件地址",
+    "logLevel": "日志级别",
+    "cacheDir": "缓存目录",
+    "tempDir": "临时目录"
+  },
+  "tray": {
+    "show": "打开窗口",
+    "quit": "退出应用"
+  },
+  "showcase": {
+    "title": "Reka UI 组件展示",
+    "subtitle": "探索所有可用的组件和主题",
+    "theme": "主题",
+    "language": "语言",
+    "darkMode": "深色模式",
+    "lightMode": "浅色模式",
+    "sections": {
+      "form": "表单组件",
+      "feedback": "反馈组件",
+      "layout": "布局组件",
+      "overlay": "浮层组件",
+      "advanced": "高级组件"
+    },
+    "components": {
+      "button": "按钮",
+      "input": "输入框",
+      "label": "标签",
+      "checkbox": "复选框",
+      "radio": "单选按钮",
+      "radioGroup": "单选组",
+      "select": "下拉选择",
+      "combobox": "组合框",
+      "card": "卡片",
+      "badge": "徽章",
+      "alert": "警告框",
+      "progress": "进度条",
+      "separator": "分隔符",
+      "tabs": "标签页",
+      "dialog": "对话框",
+      "popover": "气泡提示",
+      "dropdown": "下拉菜单",
+      "sheet": "抽屉",
+      "command": "命令栏",
+      "calendar": "日历",
+      "dataTable": "数据表格"
+    }
+  }
+}

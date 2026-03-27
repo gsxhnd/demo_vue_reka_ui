@@ -1,0 +1,143 @@
+{
+  "app": {
+    "title": "Owl - Rclone UI",
+    "subtitle": "Cloud Storage Manager"
+  },
+  "nav": {
+    "remotes": "Remotes",
+    "sync": "Sync",
+    "mount": "Mount",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "sidebar": {
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  },
+  "common": {
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "name": "Name",
+    "type": "Type",
+    "status": "Status",
+    "action": "Action",
+    "error": "Error",
+    "success": "Success",
+    "loading": "Loading..."
+  },
+  "remotes": {
+    "title": "Add Remote Cloud Service",
+    "addNew": "Add New Remote Service",
+    "provider": "Cloud Provider",
+    "config": "Configuration",
+    "empty": "No remote services added yet",
+    "selectProvider": "Please select a cloud provider",
+    "deleteConfirm": "Are you sure to delete this remote service?"
+  },
+  "sync": {
+    "title": "Sync Service",
+    "createTask": "Create Sync Task",
+    "source": "Source",
+    "destination": "Destination",
+    "status.idle": "Idle",
+    "status.running": "Running",
+    "status.paused": "Paused",
+    "status.completed": "Completed",
+    "status.error": "Error",
+    "progress": "Progress",
+    "files": "Files",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "speed": "Speed",
+    "empty": "No sync tasks created yet"
+  },
+  "mount": {
+    "title": "Mount Cloud Storage",
+    "createMount": "Create New Mount",
+    "mountPath": "Local Mount Path",
+    "readOnly": "Read Only",
+    "active": "Active",
+    "empty": "No mounts created yet"
+  },
+  "history": {
+    "title": "Sync History and Logs",
+    "duration": "Duration",
+    "size": "Data Size",
+    "empty": "No sync history"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "transfer": "Transfer",
+    "syncSettings": "Sync",
+    "notifications": "Notifications",
+    "advanced": "Advanced",
+    "language": "Language",
+    "theme": "Theme",
+    "startOnBoot": "Start on Boot",
+    "minimizeToTray": "Minimize to Tray on Close",
+    "checkUpdates": "Check Updates on Startup",
+    "concurrency": "Concurrency",
+    "bandwidthLimit": "Bandwidth Limit (KB/s)",
+    "compression": "Enable Compression",
+    "autoSync": "Auto Sync",
+    "autoSyncInterval": "Auto Sync Interval (minutes)",
+    "enableNotifications": "Enable Notifications",
+    "notificationSound": "Notification Sound",
+    "rclonePath": "Rclone Installation Path",
+    "rcloneConfigPath": "Rclone Config File Path",
+    "logLevel": "Log Level",
+    "cacheDir": "Cache Directory",
+    "tempDir": "Temp Directory"
+  },
+  "showcase": {
+    "title": "Reka UI Component Showcase",
+    "subtitle": "Explore all available components and themes",
+    "theme": "Theme",
+    "language": "Language",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "sections": {
+      "form": "Form Components",
+      "feedback": "Feedback Components",
+      "layout": "Layout Components",
+      "overlay": "Overlay Components",
+      "advanced": "Advanced Components"
+    },
+    "components": {
+      "button": "Button",
+      "input": "Input",
+      "label": "Label",
+      "checkbox": "Checkbox",
+      "radio": "Radio Button",
+      "radioGroup": "Radio Group",
+      "select": "Select",
+      "combobox": "Combobox",
+      "card": "Card",
+      "badge": "Badge",
+      "alert": "Alert",
+      "progress": "Progress",
+      "separator": "Separator",
+      "tabs": "Tabs",
+      "dialog": "Dialog",
+      "popover": "Popover",
+      "dropdown": "Dropdown",
+      "sheet": "Sheet",
+      "command": "Command",
+      "calendar": "Calendar",
+      "dataTable": "Data Table"
+    }
+  },
+  "tray": {
+    "show": "Open Window",
+    "quit": "Exit Application"
+  }
+}
